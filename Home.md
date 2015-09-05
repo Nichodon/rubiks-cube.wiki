@@ -1,4 +1,4 @@
-# Rubik's Cube
+# Nichodon's JCube
 ## Introduction
 Read this!
 ## What is a Rubik's Cube?
